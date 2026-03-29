@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    
+}
+h1{
+    background-color: #081b31;
+    color: white;
+    height: 5rem;
+    line-height: 5rem;
+
+}
+.Choice{
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Choice:hover{
+    background-color: #081b31;
+    
+    cursor: pointer;
+}
+img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.Choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem;
+    font-size: 2rem;
+    margin-top: 3rem;
+    gap: 5rem;
+}
+#user-score, #computer-score{
+    font-size: 4rem;
+}    
+
+
+/* Container jo message ko screen ke beech mein layega */
+.msg-container {
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Asli message ki styling */
+#msg {
+    background-color: #081b31; /* Gehra neela background */
+    color: white;              /* Safed text takki dikhe */
+    font-size: 2rem;
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    display: inline;           /* Box ko sirf text jitna bada rakhne ke liye */
+}
